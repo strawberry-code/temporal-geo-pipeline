@@ -22,6 +22,8 @@ docker-compose up -d
 curl -X POST -F "file=@data_input.csv" http://localhost:8081/api/pipeline/start/sync
 ```
 
+**Temporal UI**: http://localhost:8088 — monitor workflows, view execution history, and inspect activity details.
+
 ## Architecture
 
 ```
