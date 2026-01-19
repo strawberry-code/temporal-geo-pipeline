@@ -1,0 +1,22 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: temporal-geo-example
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 10MB
+      max-request-size: 10MB
+
+temporal:
+  service-address: localhost:7233
+  namespace: default
+  task-queue: geo-pipeline-queue
+
+logging:
+  level:
+    root: INFO
+    com.example.geopipeline: DEBUG
+    io.temporal: INFO

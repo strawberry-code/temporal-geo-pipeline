@@ -1,0 +1,10 @@
+# Temporal Dynamic Config - Development
+# Configurazione per ambiente di sviluppo locale
+
+frontend.enableClientVersionCheck:
+  - value: true
+    constraints: {}
+
+system.forceSearchAttributesCacheRefreshOnRead:
+  - value: true
+    constraints: {}

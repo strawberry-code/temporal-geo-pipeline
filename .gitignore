@@ -1,0 +1,48 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.swp
+
+# Kotlin/Java
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+*.war
+*.ear
+hs_err_pid*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# TLA+ / TLC
+tla-specs/*.toolbox/
+tla-specs/*_TTrace*
+tla-specs/*.out
+tla-specs/*.bin
+tla-specs/states/
+tla-specs/*.dump
+tla-specs/tla2tools.jar
+
+# Temporal
+temporal-data/
+
+# Environment
+.env
+.env.local
+
+# Claude
+CLAUDE.md
+.claude/
